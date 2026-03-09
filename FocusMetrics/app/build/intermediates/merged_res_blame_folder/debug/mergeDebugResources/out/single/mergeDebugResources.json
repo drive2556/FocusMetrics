@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\MyPC\\.gradle\\daemon\\8.7\\com.focusmetrics.app-debug-79:\\xml_network_security_config.xml.flat",
+        "source": "C:\\Users\\MyPC\\.gradle\\daemon\\8.7\\com.focusmetrics.app-main-81:\\xml\\network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\MyPC\\.gradle\\daemon\\8.7\\com.focusmetrics.app-debug-79:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\MyPC\\.gradle\\daemon\\8.7\\com.focusmetrics.app-main-81:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "com.focusmetrics.app-debug-79:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.focusmetrics.app-main-81:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\MyPC\\.gradle\\daemon\\8.7\\com.focusmetrics.app-debug-79:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\MyPC\\.gradle\\daemon\\8.7\\com.focusmetrics.app-main-81:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "com.focusmetrics.app-debug-79:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.focusmetrics.app-main-81:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.focusmetrics.app-debug-79:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.focusmetrics.app-main-81:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.focusmetrics.app-debug-79:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.focusmetrics.app-main-81:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]

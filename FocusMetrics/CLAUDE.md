@@ -85,6 +85,12 @@ TimerForegroundService
 
 ## Before Release Checklist
 
-- Replace AdMob test IDs in `ads/AdManager.kt` (interstitial) and `ads/BannerAdView.kt` (banner) with production unit IDs
-- Replace `ca-app-pub-XXXXXXXXXXXXXXXX~XXXXXXXXXX` in `AndroidManifest.xml` with the real AdMob App ID
 - Set `sdk.dir` in `local.properties` (not committed to VCS)
+
+## AdMob IDs (production)
+
+| Location | ID |
+|---|---|
+| `AndroidManifest.xml` meta-data | `ca-app-pub-9496803419838907~1822251770` |
+| `ads/AdManager.kt` interstitial | `ca-app-pub-9496803419838907/3258622377` |
+| `ads/BannerAdView.kt` banner | `ca-app-pub-9496803419838907/3258622377` |

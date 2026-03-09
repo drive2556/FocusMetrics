@@ -1,5 +1,6 @@
 package com.focusmetrics.data.db.dao
 
+import androidx.room.ColumnInfo
 import androidx.room.Dao
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
@@ -106,7 +107,13 @@ interface SessionDao {
     data class DayOfWeekStats(val dayOfWeek: String, val totalMinutes: Long, val sessionCount: Int)
     data class CategoryStats(val categoryName: String?, val colorHex: String?, val totalMinutes: Long, val sessionCount: Int)
     data class CompletionStats(val totalSessions: Int, val completedSessions: Int, val avgMinutes: Double, val totalMinutes: Long)
-    data class DailyMinutes(val dateDay: String, val totalMinutes: Long)
-    data class DailySessionCount(val dateDay: String, val sessionCount: Int)
+    data class DailyMinutes(
+        @ColumnInfo(name = "date_day") val dateDay: String,
+        val totalMinutes: Long
+    )
+    data class DailySessionCount(
+        @ColumnInfo(name = "date_day") val dateDay: String,
+        val sessionCount: Int
+    )
     data class DropOffStats(val dropOffRate: Double, val plannedMinutes: Int)
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Base theme required by AndroidManifest android:theme -->
-    <style name="Theme.FocusMetrics" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Theme.FocusMetrics" parent="Theme.AppCompat.DayNight.NoActionBar">
         <item name="android:windowSplashScreenBackground">#0D0D2B</item>
     </style>
 </resources>

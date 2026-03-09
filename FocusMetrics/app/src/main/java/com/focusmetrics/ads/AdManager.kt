@@ -17,7 +17,7 @@ class AdManager @Inject constructor(
     @ApplicationContext private val context: Context
 ) {
     // Replace with real Ad Unit ID before release
-    private val interstitialAdUnitId = "ca-app-pub-3940256099942544/1033173712" // Test ID
+    private val interstitialAdUnitId = "ca-app-pub-9496803419838907/3258622377"
 
     private var interstitialAd: InterstitialAd? = null
     private var isLoading = false

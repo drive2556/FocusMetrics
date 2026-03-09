@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.focusmetrics.app-mergeDebugResources-77:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\MyPC\\.gradle\\caches\\transforms-4\\900799dc01de2073fc04d975caac43fa\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

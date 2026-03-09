@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.focusmetrics.app-mergeDebugResources-77:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\MyPC\\.gradle\\caches\\transforms-4\\c045b6af14ad61264d3d43ed71ee85c4\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
