@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusMetrics</string>
+
+    <!-- Timer Screen -->
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_stop">Stop</string>
+    <string name="timer_skip_break">Skip Break</string>
+    <string name="timer_overtime">Overtime</string>
+    <string name="timer_break">Break</string>
+    <string name="timer_focus">Focus</string>
+    <string name="timer_add_category">Add Category</string>
+    <string name="timer_select_preset">Select Preset</string>
+
+    <!-- Analytics Screen -->
+    <string name="analytics_title">Analytics</string>
+    <string name="analytics_tab_heatmap">Heatmap</string>
+    <string name="analytics_tab_weekly">Weekly</string>
+    <string name="analytics_tab_categories">Categories</string>
+    <string name="analytics_tab_dropoff">Drop-off</string>
+    <string name="analytics_total_focus_time">Total Focus Time</string>
+    <string name="analytics_sessions_completed">Sessions Completed</string>
+    <string name="analytics_avg_session_length">Avg Session Length</string>
+    <string name="analytics_completion_rate">Completion Rate</string>
+    <string name="analytics_select_date_range">Select Date Range</string>
+    <string name="analytics_today">Today</string>
+    <string name="analytics_this_week">This Week</string>
+    <string name="analytics_this_month">This Month</string>
+    <string name="analytics_custom">Custom</string>
+    <string name="analytics_no_data">No data for selected period</string>
+
+    <!-- Streaks Screen -->
+    <string name="streaks_title">Streaks</string>
+    <string name="streaks_current_streak">Current Streak</string>
+    <string name="streaks_days">days</string>
+    <string name="streaks_todays_goal">Today\'s Goal</string>
+    <string name="streaks_minutes_focused">minutes focused</string>
+    <string name="streaks_edit_goal">Edit Goal</string>
+    <string name="streaks_goal_minutes">Daily goal (minutes)</string>
+    <string name="streaks_save">Save</string>
+    <string name="streaks_cancel">Cancel</string>
+    <string name="streaks_weekly_overview">Weekly Overview</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_categories">Categories</string>
+    <string name="settings_add_category">Add Category</string>
+    <string name="settings_category_name">Category name</string>
+    <string name="settings_presets">Presets</string>
+    <string name="settings_add_preset">Add Preset</string>
+    <string name="settings_preset_name">Preset name</string>
+    <string name="settings_preset_duration">Duration (minutes)</string>
+    <string name="settings_history">View History</string>
+    <string name="settings_delete_confirm">Delete?</string>
+    <string name="settings_delete">Delete</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Session History</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_completed">Completed</string>
+    <string name="history_filter_partial">Partial</string>
+    <string name="history_planned">Planned</string>
+    <string name="history_actual">Actual</string>
+    <string name="history_category">Category</string>
+    <string name="history_empty">No sessions yet</string>
+
+    <!-- Onboarding Screen -->
+    <string name="onboarding_welcome_title">Welcome to FocusMetrics</string>
+    <string name="onboarding_welcome_subtitle">Track your focus sessions and build consistent habits</string>
+    <string name="onboarding_preset_title">Choose Your Default Preset</string>
+    <string name="onboarding_preset_subtitle">You can change this anytime in Settings</string>
+    <string name="onboarding_categories_title">Pick Your Categories</string>
+    <string name="onboarding_categories_subtitle">Organize your focus sessions by project or activity</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_timer">Timer</string>
+    <string name="notification_channel_timer_desc">Focus timer notifications</string>
+    <string name="notification_timer_running">Focus session in progress</string>
+    <string name="notification_break_running">Break time</string>
+    <string name="notification_overtime">Overtime — great job!</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_skip_break">Skip Break</string>
+
+    <!-- Presets (defaults) -->
+    <string name="preset_pomodoro">Pomodoro</string>
+    <string name="preset_deep_work">Deep Work</string>
+    <string name="preset_short_break">Short Break</string>
+
+    <!-- Categories (defaults) -->
+    <string name="category_work">Work</string>
+    <string name="category_study">Study</string>
+    <string name="category_personal">Personal</string>
+    <string name="category_exercise">Exercise</string>
+
+    <!-- Common -->
+    <string name="common_min">min</string>
+    <string name="common_hr">hr</string>
+    <string name="common_ok">OK</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_add">Add</string>
+    <string name="common_done">Done</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Exclude databases (user may not want to restore old data) -->
+    <exclude domain="database" path="focusmetrics.db" />
+    <exclude domain="database" path="focusmetrics.db-shm" />
+    <exclude domain="database" path="focusmetrics.db-wal" />
+    <!-- Include preferences -->
+    <include domain="sharedpref" path="." />
+    <include domain="file" path="datastore" />
+</full-backup-content>
